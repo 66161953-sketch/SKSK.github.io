@@ -1,0 +1,14 @@
+<script>
+window.MONSOON_GITHUB_CONFIG = {
+    appId: "1:528815313140:web:07ec7a9694a0c8ad8e0ea1",
+    firebaseConfig: {
+        "apiKey": "AIzaSyC0_HrKCljf5t25k-KqvtWGaxOxsR9BSfY",
+        "authDomain": "sansai-erp.firebaseapp.com",
+        "projectId": "sansai-erp",
+        "storageBucket": "sansai-erp.firebasestorage.app",
+        "messagingSenderId": "528815313140",
+        "appId": "1:528815313140:web:07ec7a9694a0c8ad8e0ea1",
+        "measurementId": "G-P4NRH0RCEQ"
+}
+};
+</script>
